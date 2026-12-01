@@ -131,3 +131,4 @@
 | 129 | [Kth from End of Linked List](./GeeksForGeeks/Easy/Kth%20from%20End%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1) | Easy | 27 Nov 2026 | 08:08 pm |
 | 130 | [Remove Cycle in Linked List](./GeeksForGeeks/Medium/Remove%20Cycle%20in%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/remove-loop-in-linked-list/1) | Medium | 28 Nov 2026 | 11:52 am |
 | 131 | [Middle of Linked List](./GeeksForGeeks/Easy/Middle%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/finding-middle-element-in-a-linked-list/1) | Easy | 29 Nov 2026 | 10:50 am |
+| 132 | [Is Linked List Length Even](./GeeksForGeeks/Basic/Is%20Linked%20List%20Length%20Even) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/linked-list-length-even-or-odd/1) | Basic | 01 Dec 2026 | 03:21 pm |

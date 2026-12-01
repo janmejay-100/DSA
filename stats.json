@@ -1,14 +1,14 @@
 {
-  "totalSolved": 133,
-  "currentStreak": 16,
+  "totalSolved": 134,
+  "currentStreak": 17,
   "maxStreak": 17,
-  "lastSyncDate": "2026-11-30",
+  "lastSyncDate": "2026-12-01",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 78,
     "medium": 52,
     "hard": 3,
-    "basic": 0
+    "basic": 1
   },
   "syncedProblems": {
     "LeetCode_Power_of_Three": true,
@@ -143,7 +143,8 @@
     "GeeksForGeeks_Kth_from_End_of_Linked_List": true,
     "GeeksForGeeks_Remove_Cycle_in_Linked_List": true,
     "GeeksForGeeks_Middle_of_Linked_List": true,
-    "GeeksForGeeks_Reverse_Linked_List": true
+    "GeeksForGeeks_Reverse_Linked_List": true,
+    "GeeksForGeeks_Is_Linked_List_Length_Even": true
   },
   "activityHistory": {
     "2026-07-04": 1,
@@ -238,9 +239,10 @@
     "2026-11-27": 1,
     "2026-11-28": 1,
     "2026-11-29": 1,
-    "2026-11-30": 1
+    "2026-11-30": 1,
+    "2026-12-01": 1
   },
   "todayProblems": [
-    "Reverse Linked List"
+    "Is Linked List Length Even"
   ]
 }
