@@ -132,3 +132,4 @@
 | 130 | [Remove Cycle in Linked List](./GeeksForGeeks/Medium/Remove%20Cycle%20in%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/remove-loop-in-linked-list/1) | Medium | 28 Nov 2026 | 11:52 am |
 | 131 | [Middle of Linked List](./GeeksForGeeks/Easy/Middle%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/finding-middle-element-in-a-linked-list/1) | Easy | 29 Nov 2026 | 10:50 am |
 | 132 | [Is Linked List Length Even](./GeeksForGeeks/Basic/Is%20Linked%20List%20Length%20Even) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/linked-list-length-even-or-odd/1) | Basic | 01 Dec 2026 | 03:21 pm |
+| 133 | [Delete Middle of Linked List](./GeeksForGeeks/Easy/Delete%20Middle%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/delete-middle-of-linked-list/1) | Easy | 02 Dec 2026 | 05:24 pm |
