@@ -133,3 +133,4 @@
 | 131 | [Middle of Linked List](./GeeksForGeeks/Easy/Middle%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/finding-middle-element-in-a-linked-list/1) | Easy | 29 Nov 2026 | 10:50 am |
 | 132 | [Is Linked List Length Even](./GeeksForGeeks/Basic/Is%20Linked%20List%20Length%20Even) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/linked-list-length-even-or-odd/1) | Basic | 01 Dec 2026 | 03:21 pm |
 | 133 | [Delete Middle of Linked List](./GeeksForGeeks/Easy/Delete%20Middle%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/delete-middle-of-linked-list/1) | Easy | 02 Dec 2026 | 05:24 pm |
+| 134 | [Remove Duplicates in Sorted Linked List](./GeeksForGeeks/Easy/Remove%20Duplicates%20in%20Sorted%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/remove-duplicate-element-from-sorted-linked-list/1) | Easy | 03 Dec 2026 | 06:38 pm |
