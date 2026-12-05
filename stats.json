@@ -1,11 +1,11 @@
 {
-  "totalSolved": 139,
+  "totalSolved": 140,
   "currentStreak": 21,
   "maxStreak": 21,
   "lastSyncDate": "2026-12-05",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
-    "easy": 83,
+    "easy": 84,
     "medium": 52,
     "hard": 3,
     "basic": 1
@@ -149,7 +149,8 @@
     "GeeksForGeeks_Remove_Duplicates_in_Sorted_Linked_List": true,
     "GeeksForGeeks_Remove_Duplicates_from_Linked_List": true,
     "GeeksForGeeks_Linked_List_Delete_at_Position": true,
-    "GeeksForGeeks_Check_if_Linked_List_is_Circular": true
+    "GeeksForGeeks_Check_if_Linked_List_is_Circular": true,
+    "GeeksForGeeks_Insert_at_Middle_of_Linked_List": true
   },
   "activityHistory": {
     "2026-07-04": 1,
@@ -249,10 +250,11 @@
     "2026-12-02": 1,
     "2026-12-03": 1,
     "2026-12-04": 1,
-    "2026-12-05": 2
+    "2026-12-05": 3
   },
   "todayProblems": [
     "Linked List Delete at Position",
-    "Check if Linked List is Circular"
+    "Check if Linked List is Circular",
+    "Insert at Middle of Linked List"
   ]
 }
