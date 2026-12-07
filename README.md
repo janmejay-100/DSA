@@ -139,3 +139,4 @@
 | 137 | [Check if Linked List is Circular](./GeeksForGeeks/Easy/Check%20if%20Linked%20List%20is%20Circular) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/circular-linked-list/1?source=explore) | Easy | 05 Dec 2026 | 11:35 am |
 | 138 | [Insert at Middle of Linked List](./GeeksForGeeks/Easy/Insert%20at%20Middle%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/insert-in-middle-of-linked-list/1?source=explore) | Easy | 05 Dec 2026 | 07:27 pm |
 | 139 | [Pairwise Swap in Linked List](./GeeksForGeeks/Easy/Pairwise%20Swap%20in%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/pairwise-swap-elements-of-a-linked-list-by-swapping-data/1?source=explore) | Easy | 06 Dec 2026 | 11:33 am |
+| 140 | [Insert in Sorted List](./GeeksForGeeks/Easy/Insert%20in%20Sorted%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/insert-in-a-sorted-list/1?source=explore) | Easy | 07 Dec 2026 | 07:59 pm |
