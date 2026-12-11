@@ -1,11 +1,11 @@
 {
-  "totalSolved": 144,
-  "currentStreak": 25,
+  "totalSolved": 145,
+  "currentStreak": 1,
   "maxStreak": 25,
-  "lastSyncDate": "2026-12-09",
+  "lastSyncDate": "2026-12-11",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 88,
+    "easy": 89,
     "medium": 52,
     "hard": 3,
     "basic": 1
@@ -154,7 +154,8 @@
     "GeeksForGeeks_Pairwise_Swap_in_Linked_List": true,
     "GeeksForGeeks_Insert_in_Sorted_List": true,
     "GeeksForGeeks_Intersection_Sorted_Linked_Lists": true,
-    "GeeksForGeeks_Pair_Sum_Count_in_Two_Linked_Lists": true
+    "GeeksForGeeks_Pair_Sum_Count_in_Two_Linked_Lists": true,
+    "GeeksForGeeks_Node_at_Given_Index": true
   },
   "activityHistory": {
     "2026-07-04": 1,
@@ -258,9 +259,10 @@
     "2026-12-06": 1,
     "2026-12-07": 1,
     "2026-12-08": 1,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-11": 1
   },
   "todayProblems": [
-    "Pair Sum Count in Two Linked Lists"
+    "Node at Given Index"
   ]
 }
